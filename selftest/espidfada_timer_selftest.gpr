@@ -1,0 +1,16 @@
+--
+--  Copyright (C) 2026, Vadim Godunko <vgodunko@gmail.com>
+--
+--  SPDX-License-Identifier: Apache-2.0 WITH LLVM-exception
+--
+
+with "espidfada.gpr";
+
+library project ESPIDFAda_Timer_Selftest extends "espidfada_timer" is
+
+   for Languages use ("Ada");
+   for Library_Dir use ESPIDFAda.Crate_Library_Dir;
+   for Object_Dir use ESPIDFAda.Crate_Object_Dir;
+   for Source_Dirs use (".");
+
+end ESPIDFAda_Timer_Selftest;

@@ -1,0 +1,24 @@
+name = "espidfada_timer_selftest"
+version = "0.1.0-dev"
+website = "https://github.com/godunko/espidfada_timer"
+description = "ESP-IDF/Ada: Timer bindings (selftest)"
+
+authors = ["Vadim Godunko"]
+maintainers = ["Vadim Godunko <vgodunko@gmail.com>"]
+maintainers-logins = ["godunko"]
+licenses = "Apache-2.0 WITH LLVM-exception"
+
+[configuration]
+generate_ada = false
+generate_c = false
+generate_gpr = false
+
+[[actions]]
+type = "pre-build"
+command = ["mkdir", "-p", "../.gens"]
+
+[[depends-on]]
+espidfada_timer = "*"
+
+[[pins]]
+espidfada_timer = { path='..' }
