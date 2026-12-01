@@ -23,4 +23,4 @@ directory = "selftest"
 command = ["alr", "build"]
 
 [[depends-on]]
-espidfada = "*"
+espidfada = "^0.3.0"
